@@ -1,0 +1,11 @@
+{
+  "name": "aquaflightz-backend",
+  "displayName": "AquaFlightz Backend (SAP RAP / abapGit)",
+  "version": "1.0.0",
+  "description": "Custom subagent, static abapGit/RAP validator skill, and safety hooks for ABAP Cloud RAP development in zbackend.",
+  "suggestedPrompts": [
+    "Validate all abapGit and RAP object pairings in zbackend",
+    "Plan a new field or validation on ZR_TBL_SUPPL_TEXT",
+    "Audit OData V4 exposure in ZAPI_BACKEND_O4"
+  ]
+}
